@@ -1,0 +1,16 @@
+Vendor Invoices — June (WORKING COPY — do not sort),,,,,,,
+,,,,,,,
+Notes,Vendor,Invoice #,Date,Amount,GL,Cost Center,Currency
+office chairs,Acme Corp,INV 0093,6/3/2026,"$1,200.00",6010,CC-100,
+monitor arms,acme corp ,inv-0104,03-Jun-2026,950.50,GL 6010,100,USD
+,GLOBEX LLC,88,2026/06/05,"$ 2,340.00",6020,CC-200,
+rush order,"Globex, LLC",#0091,"June 7, 2026","1,015.75",6020,200,usd
+,Initech Inc,INV-0250,6.9.2026,$500.00,6035,CC-105,
+,,,,,,,
+credit - returned toner,"initech, inc.",251,06/11/2026,(45.00),6035,105,
+annual supplies,Umbrella Supply Co,INV 1300,2026-06-12,"$8,750.00",6040,CC-300,
+,Wayne Industries,inv 0007,6/15/26,"3,200",6050,300,
+printer ink,STARK OFFICE SOLUTIONS,0042,15-Jun-2026,$ 675.25,GL6010,CC-100,
+,Stark Office Solutions ,INV-0043,6/20/2026,"1,199.99",6010,cc 100,USD
+SUBTOTAL,,,,19786.49,,,
+end of file — do not upload below this line,,,,,,,
